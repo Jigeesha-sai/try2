@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="K Roasters – small-batch South Indian specialty coffee, roasted every Tuesday and Friday.">
+<meta name="author" content="K Roasters">
+<meta name="theme-color" content="#1f4d3a">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>K Roasters – Small-batch coffee from the Western Ghats</title>
+<base target="_self">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Ccircle cx='5' cy='5' r='5' fill='%231f4d3a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Newsreader:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+:root{--bg:#eef2ec;--ink:#1b2420;--forest:#1f4d3a;--saffron:#e8a317;--chili:#b3261e;--line:#c9d3c6;--surface:#fff;--head:"Bricolage Grotesque",system-ui,sans-serif;--body:"Newsreader",Georgia,serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#141b17;--ink:#e8eee6;--forest:#7fc4a0;--line:#2c3a32;--surface:#1b2520}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.125rem/1.65 var(--body)}
+h1,h2,h3,h4,h5,h6{font-family:var(--head);line-height:1.1;margin:0 0 .6em}
+h1{font-size:clamp(2.6rem,7vw,5rem);font-weight:800}h2{font-size:2rem}h3{font-size:1.4rem}h4{font-size:1.15rem}h5{font-size:1rem}h6{font-size:.9rem}
+a{color:var(--forest)}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--saffron);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1.25rem}
+.top{background:var(--forest);color:#fff;font:.9rem var(--head);text-align:center;padding:.4rem}
+header.site{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.8rem;flex-wrap:wrap}
+.logo{font:800 1.5rem var(--head);text-decoration:none;color:var(--ink)}
+nav ul{display:flex;gap:1.2rem;list-style:none;margin:0;padding:0;font-family:var(--head);font-weight:500}
+nav a{text-decoration:none;color:var(--ink)}nav a:hover{text-decoration:underline}
+.btn{display:inline-block;background:var(--saffron);color:#1b2420;border:0;border-radius:6px;padding:.7rem 1.3rem;font:700 1rem var(--head);cursor:pointer;text-decoration:none}
+.btn.alt{background:transparent;border:2px solid var(--forest);color:var(--forest)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;padding:4rem 0}
+.hero p.lead{font-size:1.35rem;max-width:34ch}
+.hero img,figure img{width:100%;height:auto;border-radius:10px;display:block}
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.5rem}
+article.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:1.4rem}
+.price{font:700 1.3rem var(--head);color:var(--forest)}
+table{width:100%;border-collapse:collapse;background:var(--surface)}
+caption{text-align:left;font:700 1.1rem var(--head);padding:.6rem 0}
+th,td{padding:.7rem;border-bottom:1px solid var(--line);text-align:left}
+thead th{background:var(--forest);color:#fff}
+tfoot td{font-style:italic}
+.tablewrap{overflow-x:auto}
+blockquote{margin:0;padding:1rem 1.5rem;border-left:5px solid var(--saffron);background:var(--surface);font-style:italic}
+pre,code,kbd,samp{font-family:ui-monospace,Menlo,monospace;font-size:.9em}
+pre{background:#1b2420;color:#e8eee6;padding:1rem;border-radius:8px;overflow-x:auto}
+kbd{background:var(--surface);border:1px solid var(--line);border-bottom-width:3px;border-radius:4px;padding:0 .35em}
+mark{background:var(--saffron);padding:0 .2em}
+del{color:var(--chili)}ins{text-decoration:none;border-bottom:2px solid var(--forest)}
+fieldset{border:1px solid var(--line);border-radius:8px;margin:0 0 1rem;padding:1rem}
+legend{font:700 1rem var(--head);padding:0 .4rem}
+label{display:block;font:500 .95rem var(--head);margin:.7rem 0 .2rem}
+input,select,textarea{width:100%;padding:.6rem;border:1px solid var(--line);border-radius:6px;font:1rem var(--body);background:var(--surface);color:var(--ink)}
+input[type=checkbox],input[type=radio],input[type=color]{width:auto}
+.inline label{display:inline-flex;gap:.4rem;align-items:center;margin-right:1rem}
+progress,meter{width:100%}
+details{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:.8rem 1rem;margin-bottom:.6rem}
+summary{cursor:pointer;font:700 1rem var(--head)}
+dialog{border:0;border-radius:12px;padding:2rem;max-width:420px;background:var(--surface);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.55)}
+.media{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem}
+video,canvas,iframe{width:100%;border:1px solid var(--line);border-radius:8px;background:#000}
+iframe{background:var(--surface);height:150px}
+footer.site{background:#1b2420;color:#dfe8dc;padding:3rem 0 2rem}
+footer.site a{color:var(--saffron)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2rem}
+.sr{position:absolute;left:-9999px}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding:2.5rem 0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<noscript><p class="top">JavaScript is off. The shop still works, but the cart preview and brew timer won’t.</p></noscript>
+<a class="sr" href="#main">Skip to content</a>
+<p class="top">Free shipping across India on orders above <data value="999">₹999</data> · Roasting next on <time datetime="2026-11-28">Friday, 28 November</time></p>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="#top" id="top">K Roasters</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#beans">Beans</a></li>
+        <li><a href="#story">Our story</a></li>
+        <li><a href="#brew">Brew guide</a></li>
+        <li><a href="#media">Watch &amp; listen</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <search>
+      <form role="search" action="#beans" onsubmit="return false">
+        <label class="sr" for="q">Search beans</label>
+        <input id="q" type="search" name="q" placeholder="Search beans…" list="origins" style="width:11rem">
+        <datalist id="origins"><option value="Chikmagalur"><option value="Coorg"><option value="Araku"><option value="Yercaud"></datalist>
+      </form>
+    </search>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+
+  <div class="hero">
+    <div>
+      <h1>Coffee grown for all of you  .</h1>
+      <p class="lead">We buy straight from 14 family estates in the Western Ghats and Eastern Ghats, roast twice a week in Chennai, and ship within 48 hours.</p>
+      <p><a class="btn" href="#beans">Shop this week’s beans</a> <a class="btn alt" href="#brew">Learn to brew</a></p>
+    </div>
+    <figure>
+      <picture>
+        <source media="(min-width:760px)" srcset="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%231f4d3a'/%3E%3Cellipse cx='200' cy='150' rx='70' ry='100' fill='%23e8a317' transform='rotate(25 200 150)'/%3E%3Cpath d='M180 60q40 90-10 180' stroke='%231f4d3a' stroke-width='10' fill='none'/%3E%3C/svg%3E" type="image/svg+xml">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%231f4d3a'/%3E%3Cellipse cx='200' cy='150' rx='70' ry='100' fill='%23e8a317' transform='rotate(25 200 150)'/%3E%3Cpath d='M180 60q40 90-10 180' stroke='%231f4d3a' stroke-width='10' fill='none'/%3E%3C/svg%3E" alt="A single roasted coffee bean on a green background" width="400" height="300" loading="lazy" decoding="async">
+      </picture>
+      <figcaption><small>Illustration: a freshly roasted Chikmagalur bean.</small></figcaption>
+    </figure>
+  </div>
+
+  <section id="beans" aria-labelledby="beans-h">
+    <h2 id="beans-h">This week’s beans</h2>
+    <div class="grid">
+      <article class="card">
+        <header><h3>Chikmagalur Honey</h3></header>
+        <p>Notes of jaggery, red apple and cocoa. A forgiving all-rounder for filter and moka pot.</p>
+        <p class="price"><del>₹649</del> <ins>₹549</ins> <small>/ 250 g</small></p>
+        <footer><button class="btn" type="button" data-add="Chikmagalur Honey">Add to cart</button></footer>
+      </article>
+      <article class="card">
+        <header><h3>Coorg Peaberry</h3></header>
+        <p>Round, sweet and bright, with a long <mark>orange-zest</mark> finish. Roasted light.</p>
+        <p class="price">₹699 <small>/ 250 g</small></p>
+        <footer><button class="btn" type="button" data-add="Coorg Peaberry">Add to cart</button></footer>
+      </article>
+      <article class="card">
+        <header><h3>Araku Dark</h3></header>
+        <p>Dark chocolate, toasted almond and a hint of smoke. Built for milk coffee.</p>
+        <p class="price">₹599 <small>/ 250 g</small></p>
+        <footer><button class="btn" type="button" data-add="Araku Dark">Add to cart</button></footer>
+      </article>
+    </div>
+    <p role="status" id="cart">Your cart is empty.</p>
+
+    <div class="tablewrap">
+    <table>
+      <caption>Roast guide at a glance</caption>
+      <colgroup><col><col><col span="2"></colgroup>
+      <thead><tr><th scope="col">Bean</th><th scope="col">Roast</th><th scope="col">Altitude</th><th scope="col">Best for</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Chikmagalur Honey</th><td>Medium</td><td>1,100 m</td><td>Filter, moka pot</td></tr>
+        <tr><th scope="row">Coorg Peaberry</th><td>Light</td><td>1,250 m</td><td>Pour-over</td></tr>
+        <tr><th scope="row">Araku Dark</th><td>Dark</td><td>900 m</td><td>Espresso, milk coffee</td></tr>
+      </tbody>
+      <tfoot><tr><td colspan="4">Altitudes are estate averages. Roast levels are set by colour and cup, not by time.</td></tr></tfoot>
+    </table>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="story-h">
+    <h2 id="story-h">Our story</h2>
+    <div style="display:grid;grid-template-columns:2fr 1fr;gap:2rem" class="hero" >
+    <article>
+      <h3>From a garage in Mylapore to 14 estates</h3>
+      <p>K Roasters began in 2019 with a <b>second-hand 1 kg drum roaster</b>, a borrowed garage and one question: why does the best coffee in India leave India? We now roast <em>every Tuesday and Friday</em>, and each bag carries the <i>roast date</i>, the estate and the <u>name of the picker’s cooperative</u>.</p>
+      <p>Our water-processed beans carry the mark <abbr title="Specialty Coffee Association">SCA</abbr> 84+, and we publish every cupping score. A <dfn>peaberry</dfn> is a single, round bean that forms when only one seed develops inside the cherry.</p>
+      <blockquote cite="https://example.com/review"><p>“The cleanest cup of south Indian coffee I’ve had in years.”</p><footer>— <cite>Madras Table Magazine</cite></footer></blockquote>
+      <p>As our founder says, <q>roast for the farmer first and the customer second</q>. The H<sub>2</sub>O we brew with matters too: 1 m<sup>2</sup> of shade-grown canopy supports around <s>12</s> 20 coffee plants.</p>
+      <h4>Direct-trade principles</h4>
+      <ol>
+        <li>Pay at least 40% above the commodity price.</li>
+        <li>Publish what we pay.</li>
+        <li>Visit every estate once a year.</li>
+      </ol>
+      <h5>What you won’t find here</h5>
+      <ul><li>Blends that hide defects</li><li>Plastic scoops</li></ul>
+      <h6>Fine print</h6>
+      <p><small>Prices include GST. Bags are compostable. Roast dates are printed in <bdi>IST</bdi>.</small></p>
+    </article>
+    <aside>
+      <h3>Quick facts</h3>
+      <dl>
+        <dt>Founded</dt><dd>2019, Chennai</dd>
+        <dt>Estates</dt><dd>14 partner farms</dd>
+        <dt>Roasts</dt><dd>Tuesday &amp; Friday</dd>
+        <dt>Tamil name</dt><dd><ruby>காபி<rp>(</rp><rt>kaapi</rt><rp>)</rp></ruby></dd>
+      </dl>
+      <p>Right-to-left test: <bdo dir="rtl">K </bdo></p>
+    </aside>
+    </div>
+  </section>
+
+  <section id="brew" aria-labelledby="brew-h">
+    <h2 id="brew-h">Brew guide: V60 in four minutes</h2>
+    <p>Use <var>15 g</var> of coffee to <var>250 ml</var> of water at 92–94 °C. Grind to the texture of table salt. Press <kbd>Start</kbd> on the timer below, then pour in stages.</p>
+    <pre><code>bloom   0:00  40 ml   wait 30 s
+pour 1  0:30  100 ml  slow spiral
+pour 2  1:15  110 ml  centre only
+drain   by 3:30</code></pre>
+    <p>Your scale should read <samp>250.0 g</samp> at the end. Remember to <wbr>re-<wbr>wet the paper filter first.</p>
+    <p><label for="timer">Brew timer</label>
+    <progress id="timer" max="210" value="0">0%</progress></p>
+    <p><label for="strength">Extraction (target 18–22%)</label>
+    <meter id="strength" min="14" max="26" low="18" high="22" optimum="20" value="20">20%</meter></p>
+    <p><button class="btn" type="button" id="start">Start timer</button> <output id="elapsed" for="timer">0:00</output></p>
+    <details>
+      <summary>Why is my coffee sour?</summary>
+      <p>Sourness usually means under-extraction. Grind finer, use hotter water or pour for longer.</p>
+    </details>
+    <details open>
+      <summary>How fresh is fresh?</summary>
+      <p>Best between 5 and 30 days after the roast date.</p>
+    </details>
+  </section>
+
+  <section id="media" aria-labelledby="media-h">
+    <h2 id="media-h">Watch &amp; listen</h2>
+    <div class="media">
+      <figure>
+        <video controls preload="none" width="400" height="225" poster="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 225'%3E%3Crect width='400' height='225' fill='%231f4d3a'/%3E%3Cpath d='M170 80l80 32-80 32z' fill='%23e8a317'/%3E%3C/svg%3E">
+          <source src="roasting-day.mp4" type="video/mp4">
+          <source src="roasting-day.webm" type="video/webm">
+          <track kind="captions" src="roasting-day.vtt" srclang="en" label="English" default>
+          Your browser does not support the video tag.
+        </video>
+        <figcaption>A Friday roast, start to finish (add your own video file).</figcaption>
+      </figure>
+      <figure>
+        <audio controls preload="none"><source src="farm-podcast.mp3" type="audio/mpeg">Your browser does not support audio.</audio>
+        <figcaption>Podcast: a morning on the Coorg estate.</figcaption>
+        <canvas id="chart" width="400" height="160" aria-label="Weekly roast volume chart">Roast volume chart</canvas>
+      </figure>
+      <figure>
+        <iframe title="Roastery location note" srcdoc="<body style='font:16px Georgia;padding:12px'><b>Roastery</b><br>14, Cauvery Lane, Mylapore<br>Open Tue–Sat, 9 am–6 pm</body>" loading="lazy" sandbox></iframe>
+        <figcaption>Visit us for a free cupping.</figcaption>
+      </figure>
+      <figure>
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200'%3E%3Crect width='300' height='200' fill='%23e8a317'/%3E%3Ccircle cx='90' cy='100' r='40' fill='%231f4d3a'/%3E%3Ccircle cx='200' cy='100' r='40' fill='%23b3261e'/%3E%3C/svg%3E" usemap="#shop" alt="Two clickable circles: green for the beans, red for the contact form" width="300" height="200">
+        <map name="shop"><area shape="circle" coords="90,100,40" href="#beans" alt="Go to beans"><area shape="circle" coords="200,100,40" href="#contact" alt="Go to contact"></map>
+        <figcaption>Image map: click a circle.</figcaption>
+      </figure>
+    </div>
+    <p>Inline vector: <svg width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="Coffee cup"><path d="M8 14h28v14a12 12 0 0 1-12 12h-4A12 12 0 0 1 8 28z" fill="#1f4d3a"/><path d="M36 18h4a5 5 0 0 1 0 10h-4" stroke="#e8a317" stroke-width="3" fill="none"/></svg></p>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-h">
+    <h2 id="contact-h">Wholesale &amp; contact</h2>
+    <div class="cols">
+      <form action="#" method="post" id="form" autocomplete="on">
+        <fieldset>
+          <legend>Your details</legend>
+          <label for="name">Full name</label><input id="name" name="name" type="text" required autocomplete="name">
+          <label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email">
+          <label for="tel">Phone</label><input id="tel" name="tel" type="tel" pattern="[0-9+ ]{10,14}" placeholder="+91 98765 43210">
+          <label for="date">Preferred cupping date</label><input id="date" name="date" type="date" min="2026-11-25">
+          <label for="qty">Monthly kilos: <output id="qv">10</output></label><input id="qty" name="qty" type="range" min="1" max="100" value="10">
+          <label for="num">Number of outlets</label><input id="num" name="num" type="number" min="1" max="50" value="1">
+          <label for="pw">Account password</label><input id="pw" name="pw" type="password" minlength="8">
+          <label for="site">Website</label><input id="site" name="site" type="url" placeholder="https://">
+          <label for="file">Menu or price list</label><input id="file" name="file" type="file" accept=".pdf,.jpg,.png">
+          <label for="col">Packaging colour</label><input id="col" name="col" type="color" value="#1f4d3a">
+          <input type="hidden" name="source" value="website">
+        </fieldset>
+        <fieldset>
+          <legend>What are you looking for?</legend>
+          <label for="type">Business type</label>
+          <select id="type" name="type">
+            <optgroup label="Food &amp; drink"><option>Café</option><option>Restaurant</option></optgroup>
+            <optgroup label="Other"><option>Office pantry</option><option>Retail</option></optgroup>
+          </select>
+          <p class="inline">
+            <label><input type="radio" name="grind" value="whole" checked> Whole bean</label>
+            <label><input type="radio" name="grind" value="filter"> Filter grind</label>
+            <label><input type="radio" name="grind" value="espresso"> Espresso grind</label>
+          </p>
+          <p class="inline"><label><input type="checkbox" name="news" checked> Send me the monthly roast notes</label></p>
+          <label for="msg">Message</label>
+          <textarea id="msg" name="msg" rows="4" maxlength="500" placeholder="Tell us about your café."></textarea>
+        </fieldset>
+        <button class="btn" type="submit">Request samples</button>
+        <button class="btn alt" type="reset">Clear</button>
+        <input class="btn alt" type="button" value="What happens next?" id="open">
+      </form>
+      <address>
+        <h3>Visit or write</h3>
+        K Roasters<br>14, Cauvery Lane, Mylapore<br>Chennai 600 004<br>
+        <a href="tel:+914412345678">044 1234 5678</a><br>
+        <a href="mailto:hello@karoasters.example">hello@kroasters.example</a>
+      </address>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div><h3>K  Roasters</h3><p>Small-batch coffee, roasted in Chennai.</p></div>
+      <nav aria-label="Footer"><h3>Shop</h3><ul style="list-style:none;padding:0"><li><a href="#beans">Beans</a></li><li><a href="#brew">Brew guide</a></li><li><a href="#contact" rel="nofollow">Wholesale</a></li></ul></nav>
+      <div><h3>Follow</h3><ul style="list-style:none;padding:0"><li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li><li><a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a></li><li><a href="/menu.pdf" download>Download price list</a></li></ul></div>
+    </div>
+    <hr>
+    <p><small>&copy; 2026 K Roasters Pvt. Ltd. All rights reserved. Made with &hearts; in Chennai.</small></p>
+  </div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dlg-h">
+  <form method="dialog">
+    <h3 id="dlg-h">What happens next?</h3>
+    <menu style="padding-left:1.2rem;margin:0 0 1rem">
+      <li>We reply within one working day.</li>
+      <li>You get 3 sample bags, free.</li>
+      <li>We book a cupping at your café.</li>
+    </menu>
+    <button class="btn" value="ok">Got it</button>
+  </form>
+</dialog>
+
+<template id="row">
+  <li><strong class="n"></strong> <span class="q"></span></li>
+</template>
+
+<script>
+(function(){
+  var cart=[], status=document.getElementById("cart");
+  document.querySelectorAll("[data-add]").forEach(function(b){
+    b.addEventListener("click",function(){
+      cart.push(b.dataset.add);
+      status.textContent="In your cart: "+cart.join(", ")+".";
+    });
+  });
+  var dlg=document.getElementById("dlg");
+  document.getElementById("open").addEventListener("click",function(){dlg.showModal()});
+  var qty=document.getElementById("qty"),qv=document.getElementById("qv");
+  qty.addEventListener("input",function(){qv.textContent=qty.value});
+  document.getElementById("form").addEventListener("submit",function(e){
+    e.preventDefault();alert("Thanks! We'll be in touch within one working day.");
+  });
+  var t=null,s=0,bar=document.getElementById("timer"),out=document.getElementById("elapsed"),btn=document.getElementById("start");
+  btn.addEventListener("click",function(){
+    if(t){clearInterval(t);t=null;btn.textContent="Start timer";return}
+    btn.textContent="Pause timer";
+    t=setInterval(function(){
+      s=Math.min(210,s+1);bar.value=s;
+      out.textContent=Math.floor(s/60)+":"+String(s%60).padStart(2,"0");
+      if(s===210){clearInterval(t);t=null;btn.textContent="Start timer";s=0}
+    },1000);
+  });
+  var c=document.getElementById("chart").getContext("2d"),d=[40,65,50,80,70,95,60],days="MTWTFSS";
+  c.fillStyle="#1f4d3a";
+  d.forEach(function(v,i){c.fillRect(20+i*52,150-v,36,v)});
+  c.fillStyle="#e8a317";c.font="12px sans-serif";
+  d.forEach(function(v,i){c.fillText(days[i],34+i*52,157)});
+})();
+</script>
+</body>
+</html>
